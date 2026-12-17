@@ -45,6 +45,7 @@ BASE_PACKAGES=(
     gnupg
     libaio1
     libatomic1
+    libbrotli1
     libcurl4
     libdbd-mysql-perl
     libwww-perl
@@ -83,26 +84,26 @@ mysql57)
     )
     ;;
 mysql80)
-    mysql8_version=8.0.30
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-common_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-common_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/libmysqlclient21_${mysql8_version}-1debian11_amd64.deb /tmp/libmysqlclient21_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client-core_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-community-client-core_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client-plugins_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-community-client-plugins_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-community-client_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-client_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-client_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-server-core_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-community-server-core_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-server_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-community-server_${mysql8_version}-1debian11_amd64.deb
-    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-server_${mysql8_version}-1debian11_amd64.deb /tmp/mysql-server_${mysql8_version}-1debian11_amd64.deb
+    mysql8_version=8.0.40
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-common_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-common_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/libmysqlclient21_${mysql8_version}-1debian12_amd64.deb /tmp/libmysqlclient21_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client-core_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-community-client-core_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client-plugins_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-community-client-plugins_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-client_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-community-client_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-client_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-client_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-server-core_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-community-server-core_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-community-server_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-community-server_${mysql8_version}-1debian12_amd64.deb
+    do_fetch https://repo.mysql.com/apt/debian/pool/mysql-8.0/m/mysql-community/mysql-server_${mysql8_version}-1debian12_amd64.deb /tmp/mysql-server_${mysql8_version}-1debian12_amd64.deb
     PACKAGES=(
-        /tmp/mysql-common_${mysql8_version}-1debian11_amd64.deb
-        /tmp/libmysqlclient21_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-community-client-core_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-community-client-plugins_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-community-client_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-client_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-community-server-core_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-community-server_${mysql8_version}-1debian11_amd64.deb
-        /tmp/mysql-server_${mysql8_version}-1debian11_amd64.deb
+        /tmp/mysql-common_${mysql8_version}-1debian12_amd64.deb
+        /tmp/libmysqlclient21_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-community-client-core_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-community-client-plugins_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-community-client_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-client_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-community-server-core_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-community-server_${mysql8_version}-1debian12_amd64.deb
+        /tmp/mysql-server_${mysql8_version}-1debian12_amd64.deb
         percona-xtrabackup-80
     )
     ;;
@@ -148,7 +149,7 @@ mysql57)
     echo 'deb http://repo.mysql.com/apt/debian/ buster mysql-5.7' > /etc/apt/sources.list.d/mysql.list
     ;;
 mysql80)
-    echo 'deb http://repo.mysql.com/apt/debian/ bullseye mysql-8.0' > /etc/apt/sources.list.d/mysql.list
+    echo 'deb http://repo.mysql.com/apt/debian/ bookworm mysql-8.0' > /etc/apt/sources.list.d/mysql.list
     ;;
 esac
 
@@ -157,7 +158,10 @@ case "${FLAVOR}" in
 mysql57)
     echo 'deb http://repo.percona.com/apt buster main' > /etc/apt/sources.list.d/percona.list
     ;;
-mysql80|percona57)
+mysql80)
+    echo 'deb http://repo.percona.com/apt bookworm main' > /etc/apt/sources.list.d/percona.list
+    ;;
+percona57)
     echo 'deb http://repo.percona.com/apt bullseye main' > /etc/apt/sources.list.d/percona.list
     ;;
 percona80)
@@ -191,6 +195,11 @@ apt-get update
 for i in $(seq 1 $MAX_RETRY); do apt-get install -y --no-install-recommends "${PACKAGES[@]}" && break; done
 if [[ "$i" = "$MAX_RETRY" ]]; then
     exit 1
+fi
+
+# Verify CVE-2026-111497 (Brotli) is patched on Debian 12.
+if [[ "${FLAVOR}" == "mysql80" ]]; then
+    dpkg --compare-versions "$(dpkg-query -W -f='${Version}' libbrotli1)" ge "1.0.9-2+deb12u1"
 fi
 
 # Clean up files we won't need in the final image.
